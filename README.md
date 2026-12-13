@@ -15,7 +15,7 @@
 | **Elderly Behavior Detector** | Real-time posture and fall detection | MediaPipe, Flask, ML/CNN | 🥇 1st place, Building with AI Hackathon |
 
 ## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peerasak-singpayakdach-0509a9274/](https://www.linkedin.com/in/peerasakspyd/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peerasakspyd)
 
 # 💻 Tech Stack:
 ## Language
