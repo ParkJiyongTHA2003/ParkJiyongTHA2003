@@ -1,5 +1,4 @@
-# Hi, I'm Peerasak Singpayakdach 👋
-**Software Engineer | Full Stack Developer | AI Developer** · Bangkok, Thailand
+![Peerasak Singpayakdach](./assets/header.svg)
 
 - 💼 Working as a Developer
 - 🎓 B.Sc. Applied Computer Science – Multimedia, KMUTT (2022 – 2026)
@@ -33,6 +32,9 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) 
 ## Testing
 ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) 
+
+## 🐍 Contribution Snake
+![Contribution snake](https://raw.githubusercontent.com/ParkJiyongTHA2003/ParkJiyongTHA2003/output/snake.svg)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=ParkJiyongTHA2003&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
