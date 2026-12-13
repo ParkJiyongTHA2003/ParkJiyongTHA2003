@@ -12,7 +12,7 @@
 |---|---|---|---|
 | **EYEMOD** (Capstone) | Real-time campus emergency notification platform | Next.js, Supabase, Redis, Kubernetes | 🏆 Best Thesis Award · latency 8,037 ms → 119 ms |
 | **LegoLegals** | AI legal contract management | Next.js, FastAPI, Neo4j, LangGraph | Top 16, Chula LegalTech Hackathon |
-| **RoamingMonkey** (Freelance) | eSIM / SIM e-commerce platform | Next.js, NestJS, Prisma, PostgreSQL | End-to-end build and launch |
+| **E-sim Website** (Freelance) | eSIM / SIM e-commerce platform | Next.js, NestJS, Prisma, PostgreSQL | End-to-end build and launch |
 | **Elderly Behavior Detector** | Real-time posture and fall detection | MediaPipe, Flask, ML/CNN | 🥇 1st place, Building with AI Hackathon |
 
 ## 🌐 Socials
